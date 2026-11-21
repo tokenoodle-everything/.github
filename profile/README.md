@@ -1,8 +1,9 @@
 # Tokenoodle Everything
 
-[![PayPal](https://img.shields.io/badge/PayPal-Donate-blue?logo=paypal)](https://paypal.me/tokenoodle)
+
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/W6X42B1NF9)
 
 Why you **don't** use tokenoodle-everything?
 
-Newsletter! <https://newsletter.tokenoodle.com>
+~~Newsletter! <https://newsletter.tokenoodle.com>~~
 Meet us <support@tokenoodle.com>
